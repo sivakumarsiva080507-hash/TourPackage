@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import './Users.css'
 import axios from 'axios'
 const Users = () => {
-    const URL = "http://localhost:5000"
+    const URL = "https://tourpackage-backend.onrender.com"
     const [data, setData] = useState([])
     const fetchUsers = async () => {
         const response = await axios.get(`${URL}/api/user/allusers`)
