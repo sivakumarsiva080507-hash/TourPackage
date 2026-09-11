@@ -4,7 +4,7 @@ import add from '../assets/add.png'
 import axios from 'axios'
 const Addpackage = () => {
   const [image, setImage] = useState(false)
-  const url = "http://localhost:5000"
+  const url = "https://tourpackage-backend.onrender.com"
   const [data, setData] = useState({
     name: "",
     image: "",
