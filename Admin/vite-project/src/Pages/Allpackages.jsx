@@ -6,7 +6,7 @@ import { useEffect } from 'react'
 import { useNavigate } from 'react-router-dom';
 const Allpackages = () => {
     const navigate=useNavigate()
-    const url="http://localhost:5000"
+    const url="https://tourpackage-backend.onrender.com"
     const[allpackages,setAllPackages]=useState([])
     const fetchAllPackages=async (event) => {
         
