@@ -4,7 +4,7 @@ import { useState } from 'react'
 import axios from 'axios'
 import { useEffect } from 'react'
 const Dashboard = () => {
-    const url="http://localhost:5000"
+    const url="https://tourpackage-backend.onrender.com"
     const[dashboard,setDashboard]=useState([])
     const fetchDashboard=async()=>{
         const response=await axios.get(`${url}/api/dashboard`)
