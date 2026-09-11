@@ -1,0 +1,65 @@
+.dashboard{
+    background-color: rgb(248, 247, 247);
+    width: 100%;
+    height: 100vh;
+    padding: 35px;
+}
+.dashboard h1{
+    text-align: center;
+    color: #4f09f3;
+}
+.dashboard-cards{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    gap: 10px;
+}
+
+.dashboard-card1,.dashboard-card2,.dashboard-card3,.dashboard-card4{
+    background-color: #10B981;
+    padding: 15px;
+    border-radius: 10px;
+    width: 220px;
+    height: 150px;
+    color: white;
+}
+.dashboard-card2{
+    background-color: #8B5CF6;
+}
+.dashboard-card3{
+    background-color: #F59E0B;
+}
+.dashboard-card4{
+    background-color: #3B82F6;
+}
+.dashboard-card-contents{
+    margin-top: 27px;
+    text-align: center;
+    align-items: center;
+}
+.dashboard-card-contents h3{
+    margin: 15px 0 0 0 ;
+}
+.dashboard-status{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    text-align: center;
+}
+.status-confirm,.status-pending,.status-cancel{
+    background-color: #DCFCE7;
+    width: 250px;
+    border-radius: 10px;
+    padding: 20px;
+    color: #15803D;
+}
+.status-pending{
+    background-color: #FEF3C7;
+    color: #B45309;
+}
+.status-cancel{
+    background-color: #FEE2E2;
+    color: #DC2626;
+}

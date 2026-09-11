@@ -1,0 +1,28 @@
+
+.footer{
+    background-color: var(--primary);
+    color: #F8FAFC;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr ;
+    margin-top: 20px;
+    padding: 10px 10px;
+}
+.footer-left,.footer-center,.footer-right{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+.copy{
+    background-color: var(--primary);
+    text-align: center;
+    color: #F8FAFC;
+}
+
+@media (max-width:768px) {
+    .footer{
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+}

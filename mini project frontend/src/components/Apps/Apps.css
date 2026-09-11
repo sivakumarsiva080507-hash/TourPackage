@@ -1,0 +1,27 @@
+.apps h2{
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 600;
+    color: var(--secondary);
+}
+.app-img{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px;
+}
+.app-img img{
+    width: 200px;
+}
+
+@media (max-width:768px) {
+    .app-img{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+    .app-img img{
+        width: 200px;
+    }
+}
