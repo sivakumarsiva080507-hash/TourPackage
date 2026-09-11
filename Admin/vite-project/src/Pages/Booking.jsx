@@ -17,7 +17,7 @@ import {
   faPlaneDeparture
 } from "@fortawesome/free-solid-svg-icons";
 const Booking = () => {
-  const URL = "http://localhost:5000"
+  const URL = "https://tourpackage-backend.onrender.com"
   const [data, setData] = useState([])
   const fetchBookings = async () => {
     const response = await axios.get(`${URL}/api/booking/allbookings`)
