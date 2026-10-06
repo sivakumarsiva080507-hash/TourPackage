@@ -7,7 +7,7 @@ import { useEffect } from 'react'
 import './UpdatePackage.css'
 const UpdatePackage = () => {
     const { id } = useParams()
-    const url = "http://localhost:5000"
+    const url = "https://tourpackage-backend.onrender.com"
     const [image, setImage] = useState(false)
     const [data, setData] = useState({
         name: "",
