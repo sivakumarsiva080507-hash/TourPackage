@@ -2,8 +2,8 @@ import mongoose from "mongoose";
 
 
 const bookingSchema=mongoose.Schema({
-    userId: { type: mongoose.Schema.Types.ObjectId,ref: "User",required: true},
-    packageId:{type: mongoose.Schema.Types.ObjectId,ref: "Package",required: true},
+    userId: { type: mongoose.Schema.Types.ObjectId,ref: "login",required: true},
+    packageId:{type: mongoose.Schema.Types.ObjectId,ref: "package",required: true},
     packageName:{type:String,required:true},
     name:{type:String,required:true},
     phone_number:{type:Number,required:true},

@@ -5,8 +5,15 @@ import { Storecontext } from '../../../Storecontext'
 import './Booking.css'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faCircleCheck,
+
   faCheckDouble,
+  faCalendarDays,
+  faCircleXmark,
+  faCircleCheck,
+  faClock,
+  faUser,
+  faChild,
+  faIndianRupeeSign
 } from "@fortawesome/free-solid-svg-icons";
 const Bookings = () => {
   const { URL, token } = useContext(Storecontext)
@@ -15,6 +22,7 @@ const Bookings = () => {
     try {
       const response = await axios.get(`${URL}/api/booking/mybookings`, { headers: { token } })
       setBookings(response.data.data);
+      console.log(response.data.data)
     } catch (error) {
       console.log(error)
     }
@@ -31,26 +39,46 @@ const Bookings = () => {
     <div className="bookings">
       <h1>My Bookings</h1>
       <div className="booking-container">
-        {bookings.map((item) => (
-          <div className="booking-card" key={item._id}>
-            <div className="booking-info">
-              <h2>{item.packageName}</h2>
-
-              <p>Travel Date : {item.travelDate}</p>
-
-              <p>Adults : {item.adults}</p>
-
-              <p>Children : {item.children}</p>
-
-              <p>Total Amount : ₹{item.totalAmount}</p>
-
-              <h4 className={`status ${item.status}`}>  {item.status}</h4>
-
+        {bookings.map((item, index) => {
+          return (
+            <div className="booking-card" key={index}>
+              <div className="booking-image">
+                <img src={`http://localhost:5000/images/${item.packageId.image}`} alt="" />
+              </div>
+              <div className="mybooking-details">
+                <h2>{item.packageName}</h2>
+                <h3><FontAwesomeIcon icon={faCalendarDays} />Travel Date:   {item.travelDate}</h3>
+                <div className="booking-person">
+                  <div className="booking-person1">
+                    <h3><FontAwesomeIcon icon={faUser} />Adults:</h3>
+                    <h4>{item.adults}</h4>
+                  </div>
+                  <div className="booking-person1">
+                    <h3><FontAwesomeIcon icon={faChild} />Childrens:</h3>
+                    <h4>{item.children}</h4>
+                  </div>
+                </div>
+              </div>
+              <div className="booking-amount">
+                <div className="amount-box">
+                  ₹
+                </div>
+                <div className="amount-details">
+                  <span>Total Amount</span>
+                  <h3 style={{textAlign:"center"}}>₹{item.totalAmount}</h3>
+                </div>
+              </div>
+              <div className="booking-status">
+                <div className={`status ${item.status}`}>
+                  {item.status === "Pending" && <FontAwesomeIcon icon={faClock} />}
+                  {item.status === "Confirmed" && <FontAwesomeIcon icon={faCircleCheck} />}
+                  {item.status === "Cancelled" && <FontAwesomeIcon icon={faCircleXmark} />}
+                  <span>{item.status}</span>
+                </div>
+              </div>
             </div>
-
-          </div>
-        ))}
-
+          )
+        })}
       </div>
     </div>
   )

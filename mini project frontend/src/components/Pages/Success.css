@@ -7,7 +7,7 @@
 .success img{
     width: 250px;
 }
-.success h1,h3{
+.success h1,.success h3{
     margin: 2px;
     color: green;
 }

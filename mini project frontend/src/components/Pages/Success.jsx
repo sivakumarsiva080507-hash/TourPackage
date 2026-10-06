@@ -9,8 +9,10 @@ const Success = () => {
         <img src={assets.tick} alt="Booking succesful" />
         <h1>Package Booked </h1>
         <h1> Successfully!</h1>
-        <h3>Thanks you for booking with us.</h3>
-        <h3>We look forward to serve you!</h3>
+        <div className="bookingsuccessful">
+          <h3>Thanks you for booking with us.</h3>
+          <h3>We look forward to serve you!</h3>
+        </div>
         <button className='successful-btn' onClick={()=>{navigate('/')}}>Back to Home</button>
     </div>
   )

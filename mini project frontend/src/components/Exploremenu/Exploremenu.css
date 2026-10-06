@@ -34,3 +34,60 @@
     border: 4px solid var(--secondary);
     padding: 2px;
 }
+@media (max-width: 768px) {
+    .exploremenu {
+        margin-top: 30px;
+        padding: 0 20px;
+    }
+    .exploremenu h2 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+    .exploremenu-list {
+        gap: 22px;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        scrollbar-width: none;
+        padding-bottom: 8px;
+    }
+    .explore-item {
+        flex: 0 0 auto;
+        text-align: center;
+    }
+    .explore-item img {
+        width: 85px;
+        height: 85px;
+    }
+    .explore-item p {
+        font-size: 14px;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .exploremenu {
+        margin-top: 25px;
+        padding: 0 15px;
+    }
+    .exploremenu h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+    .exploremenu-list {
+        gap: 18px;
+        overflow-x: auto;
+        padding-bottom: 8px;
+    }
+    .explore-item {
+        flex: 0 0 auto;
+        min-width: 70px;
+    }
+    .explore-item img {
+        width: 70px;
+        height: 70px;
+    }
+    .explore-item p {
+        font-size: 13px;
+        margin-top: 6px;
+    }
+}
