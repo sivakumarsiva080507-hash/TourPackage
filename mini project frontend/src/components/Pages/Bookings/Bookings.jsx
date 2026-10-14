@@ -43,7 +43,7 @@ const Bookings = () => {
           return (
             <div className="booking-card" key={index}>
               <div className="booking-image">
-                <img src={`http://localhost:5000/images/${item.packageId.image}`} alt="" />
+                <img src={`https://tourpackage-backend.onrender.com/images/${item.packageId.image}`} alt="" />
               </div>
               <div className="mybooking-details">
                 <h2>{item.packageName}</h2>
