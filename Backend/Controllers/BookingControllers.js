@@ -46,7 +46,7 @@ export const removeBooking=async (req,res) => {
 
 export const allBookings=async (req,res) => {
     try {
-        const bookings=await bookingModel.find({}).sort({ createdAt: -1 }).populate("userId", "name email") .populate("packageId")
+        
         res.json({success:true,data:bookings})
     } catch (error) {
         console.log(error);
