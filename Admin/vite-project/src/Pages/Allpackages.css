@@ -56,4 +56,61 @@
 .remove{
     background-color: red;
     color: white;
+}/* Phone Responsive */
+@media (max-width: 767px) {
+    .allpackage .all-packages {
+        height: auto;
+        min-height: 100vh;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .all-packages h1 {
+        font-size: 24px;
+        margin: 15px 0 20px;
+    }
+
+    .allpackage-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .allpackages-card {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .allpackage-card {
+        padding: 0 0 15px;
+        border-radius: 14px;
+        overflow: hidden;
+        min-width: 0;
+    }
+
+    .allpackage-card img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+    }
+
+    .allpackage-card h3,
+    .allpackage-card h4 {
+        overflow-wrap: anywhere;
+        margin: 8px 12px;
+    }
+
+    .allpack-btns {
+        gap: 10px;
+        margin: 12px;
+    }
+
+    .edit,
+    .remove {
+        flex: 1;
+        padding: 11px 8px;
+        font-size: 14px;
+    }
 }

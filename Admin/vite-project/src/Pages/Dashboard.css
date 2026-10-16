@@ -62,4 +62,60 @@
 .status-cancel{
     background-color: #FEE2E2;
     color: #DC2626;
+}@media (max-width: 767px) {
+    .dashboard {
+        width: 100%;
+        height: auto;
+        min-height: calc(100vh - 70px);
+        padding: 18px 12px;
+        box-sizing: border-box;
+        overflow-x: hidden;
+    }
+
+    .dashboard h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .dashboard-cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+    }
+
+    .dashboard-card1,
+    .dashboard-card2,
+    .dashboard-card3,
+    .dashboard-card4 {
+        width: 100%;
+        min-width: 0;
+        height: 125px;
+        padding: 12px 8px;
+        box-sizing: border-box;
+        overflow-wrap: anywhere;
+    }
+
+    .dashboard-card-contents {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    .dashboard-card-contents h3 {
+        font-size: 15px;
+    }
+
+    .dashboard-status {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .status-confirm,
+    .status-pending,
+    .status-cancel {
+        width: 100%;
+        box-sizing: border-box;
+    }
 }

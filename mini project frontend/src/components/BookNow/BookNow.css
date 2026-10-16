@@ -21,11 +21,11 @@
 }
 .package-container{
     background-color: white;
-    width: 27%;
+    width: 25%;
     border-radius: 12px;
     padding: 15px;
     position: absolute;
-    left: 40px; 
+    left: 31px; 
     top: 40%;
 }
 .book-price,.book-total{

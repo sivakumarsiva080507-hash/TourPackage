@@ -32,18 +32,29 @@ const Bookings = () => {
       fetchBookings()
     }
   }, [token])
+  bookings.forEach((e, index) => {
+    if (e.packageId === null) {
+        console.log("❌ NULL PACKAGE AT INDEX:", index);
+        console.log("Booking:", e);
+    }
+});
   useEffect(() => {
     console.log("Bookings state:", bookings);
   }, [bookings]);
+  if (bookings.length==0) {
+        console.log("Loading")
+        return <h2 className='loading'></h2>;
+    }
   return (
     <div className="bookings">
       <h1>My Bookings</h1>
       <div className="booking-container">
+        
         {bookings.map((item, index) => {
           return (
             <div className="booking-card" key={index}>
               <div className="booking-image">
-                <img src={`http://localhost:5000/images/${item.packageId.image}`} alt="" />
+                <img src={`https://tourpackage-backend.onrender.com/images/${item.packageId.image}`} alt="" />
               </div>
               <div className="mybooking-details">
                 <h2>{item.packageName}</h2>

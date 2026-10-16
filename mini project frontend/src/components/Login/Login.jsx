@@ -62,9 +62,9 @@ const Login = ({setShowLogin}) => {
                     <p onClick={()=>setShowLogin(false)}>x</p>
                 </div>
                 <div className="form-inputs">
-                    {currentstate === "Login" ? <></> : <input type="text"onChange={onchange} name="name" value={data.name} required placeholder='Your Name' />}
-                    <input type="email" onChange={onchange} name="email" value={data.email} required placeholder='Your Email' />
-                    <input type="password" onChange={onchange} name="password" value={data.password} id="" placeholder='Your Password' required />
+                    {currentstate === "Login" ? <></> : <input type="text"onChange={onchange} name="name" value={data.name} required placeholder='Enter Name' />}
+                    <input type="email" onChange={onchange} name="email" value={data.email} required placeholder='Enter Email' />
+                    <input type="password" onChange={onchange} name="password" value={data.password} id="" placeholder='Enter Password' required />
                     <button type="submit" className='login-btn'>{currentstate === "Login" ? "Login" : "Create Account"}</button>
                 </div>
                 <div className="login-conditons">

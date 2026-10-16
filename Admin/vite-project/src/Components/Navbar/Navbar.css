@@ -15,3 +15,21 @@
     justify-content: space-between;
     align-items: center;
 }
+/* Phone Responsive */
+@media (max-width: 767px) {
+    .navbar {
+        padding: 14px 12px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .nav-contents {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .nav-contents h1,
+    .nav-contents h2 {
+        font-size: 18px;
+    }
+}

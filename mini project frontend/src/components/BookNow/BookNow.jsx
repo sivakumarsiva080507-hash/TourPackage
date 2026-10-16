@@ -78,7 +78,7 @@ const BookNow = ({setShowLogin}) => {
         fetchPackage()
     }, [])
     if (!pkg) {
-        return <h2>Loading...</h2>;
+        return <h2 className='loading'></h2>;
     }
     const totalAmount = totalPeople * pkg.price;
     const today = new Date().toISOString().split("T")[0];

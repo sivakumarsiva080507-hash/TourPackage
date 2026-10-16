@@ -33,7 +33,7 @@ const Navheroexp = ({ setShowLogin, setLogout }) => {
                             </div>
                             <li onClick={() => { navigate('/mybookings'), setDropdown(false) }}><FontAwesomeIcon icon={faBook} /><p>My Bookings</p></li>
                             <hr />
-                            <li onClick={() => { setLogout(true) }}><FontAwesomeIcon icon={faDoorOpen} /><p>Log Out</p></li>
+                            <li onClick={() => {[ setLogout(true),setDropdown(false)] }}><FontAwesomeIcon icon={faDoorOpen} /><p>Log Out</p></li>
                             <hr />
                             <li><button onClick={() => setDropdown(false)} className='profile-btn'>Close</button></li>
                         </ul> : <></>}

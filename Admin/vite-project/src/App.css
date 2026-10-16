@@ -1,8 +1,24 @@
-.app{
-    display:flex;
+.app {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
 }
 
-.main{
-    flex:1;
-    margin-left:250px;
+.main {
+    flex: 1;
+    min-width: 0;
+    margin-left: 250px;
+}
+
+@media (max-width: 767px) {
+    .app {
+        display: block;
+        width: 100%;
+    }
+
+    .main {
+        width: 100%;
+        margin-left: 0;
+        min-width: 0;
+    }
 }

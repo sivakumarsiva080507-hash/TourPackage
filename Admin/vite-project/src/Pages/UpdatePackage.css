@@ -86,3 +86,59 @@
 .update-btn:hover {
     background: rgb(202, 202, 4);
 }
+/* Phone Responsive */
+@media (max-width: 767px) {
+    .update-package {
+        height: auto;
+        min-height: 100vh;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .update-package h1 {
+        font-size: 24px;
+        margin: 12px 0 20px;
+    }
+
+    .updatepackage-form {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 20px 15px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .update-right,
+    .update-left {
+        gap: 20px;
+        min-width: 0;
+    }
+
+    .update-inputs input,
+    .update-right select,
+    .update-inputs textarea {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .update-inputs textarea {
+        min-height: 120px;
+    }
+
+    .update-inputs img {
+        width: 100%;
+        max-width: 280px;
+        height: 140px;
+        object-fit: cover;
+    }
+
+    .update-btn {
+        grid-column: 1;
+        width: 100%;
+        max-width: 200px;
+        padding: 12px;
+        font-size: 15px;
+    }
+}

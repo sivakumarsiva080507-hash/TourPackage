@@ -92,3 +92,58 @@
 .submit-btn:hover {
     background: #0284c7;
 }
+/* Phone Responsive */
+@media (max-width: 767px) {
+    .addpackage {
+        height: auto;
+        min-height: 100vh;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .addpackage h1 {
+        font-size: 24px;
+        margin: 12px 0 20px;
+    }
+
+    .addpackage-form {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 20px 15px;
+        border-radius: 12px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    .addform-right,
+    .addform-left {
+        gap: 20px;
+        min-width: 0;
+    }
+
+    .addform-inputs input,
+    .addform-right select,
+    .addform-inputs textarea {
+        box-sizing: border-box;
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .addform-inputs textarea {
+        min-height: 120px;
+    }
+
+    .addform-inputs img {
+        max-width: 100%;
+        height: 110px;
+        box-sizing: border-box;
+    }
+
+    .submit-btn {
+        grid-column: 1;
+        width: 100%;
+        max-width: 200px;
+        padding: 12px;
+        font-size: 15px;
+    }
+}

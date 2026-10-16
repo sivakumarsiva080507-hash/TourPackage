@@ -39,7 +39,7 @@ const Packagedetails = () => {
     fetchPackage();
 }, []);
 if (pkg === null) {
-    return <h2>Loading...</h2>;
+    return <h2 className='loading'></h2>;
 }
   return (
     <div className="main-container">

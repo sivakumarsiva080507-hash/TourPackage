@@ -25,9 +25,9 @@ const Packages = ({ category }) => {
     useEffect(() => {
         fetchPackages()
     }, [])
-    if (packages === null) {
+    if (packages.length==0) {
         console.log("Loading")
-        return <h2>Loading...</h2>;
+        return <h2 className='loading'></h2>;
     }
     return (
         <div className="packages" id='packages'>
