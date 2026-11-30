@@ -29,13 +29,7 @@ const Header = () => {
                 backgroundImage: `url(${images[currentindex]})`
             }}
         >
-            <div className="hero-contents">
-                <a href="#packages">
-                    <button className="hero-btn">
-                        View packages
-                    </button>
-                </a>
-            </div>
+            
         </div>
     );
 };
