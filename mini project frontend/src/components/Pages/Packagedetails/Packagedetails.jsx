@@ -37,10 +37,10 @@ const Packagedetails = () => {
   };
   useEffect(() => {
     fetchPackage();
-}, []);
-if (pkg === null) {
+  }, []);
+  if (pkg === null) {
     return <h2 className='loading'></h2>;
-}
+  }
   return (
     <div className="main-container">
       <div className="img">
@@ -57,14 +57,19 @@ if (pkg === null) {
               <hr />
             </div>
             <div className="description">
-              <h2>Activites</h2>
-              {pkg.description.map((day, index) => {
-                return (
-                  <div className="description-contents">
-                    <h3>{day}</h3>
-                  </div>
-                )
-              })}
+              <h2>Activities</h2>
+
+              {(Array.isArray(pkg.description)
+                ? pkg.description
+                : typeof pkg.description === "string"
+                  ? pkg.description.replace(/^\[|\]$/g, "").split(",")
+                  : []
+              ).map((day, index) => (
+                <div className="description-contents" key={index}>
+                  <h3>{day.trim()}</h3>
+                </div>
+              ))}
+
               <hr />
             </div>
             <div className="highlights">

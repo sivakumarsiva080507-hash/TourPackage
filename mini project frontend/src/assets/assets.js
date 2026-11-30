@@ -5,7 +5,6 @@ import  menu_5 from './menuimg4.jpg'
 import  menu_6 from './menuimg5.jpg'
 import  menu_7 from './menuimg6.jpg'
 import menu_1 from './aero.jpg'
-import  hero from './hero.jpg'
 import playstore from './playstore.jpg'
 import applestore from './applestore.jpg'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -31,12 +30,19 @@ import safari_1 from './safari_1.jpg';
 import safari_2 from './safari_2.jpg';
 import safari_3 from './safari_3.jpg';
 import tick from './tick.png'
+import hero from './1.png'
+
+import hero2 from './heo2.png'
+import hero3 from './hero3.png'
+
 
 export const assets={
     hero,
     applestore,
     playstore,
-    tick
+    tick,
+    hero2,
+    hero3
 }
 export const menu_list=[
     {

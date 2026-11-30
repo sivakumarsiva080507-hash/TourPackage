@@ -88,7 +88,7 @@ export default function Sidebar() {
             <span className="active-pill" />
           </NavLink>
 
-          <NavLink to="/notifications" className={({ isActive }) => `nav-link${isActive ? " active" : ""}`} onClick={closeMobile} title={collapsed ? "Notifications" : ""}>
+          <NavLink to="/add" className={({ isActive }) => `nav-link${isActive ? " active" : ""}`} onClick={closeMobile} title={collapsed ? "Notifications" : ""}>
             <span className="nav-icon"><i className="fa-solid fa-bell"></i></span>
             <span className="nav-label">Notifications</span>
             <span className="nav-badge">4</span>

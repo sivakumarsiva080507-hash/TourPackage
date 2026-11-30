@@ -44,15 +44,26 @@ export const removeBooking=async (req,res) => {
 
 //all booking
 
-export const allBookings=async (req,res) => {
-    try {
-        
-        res.json({success:true,data:bookings})
-    } catch (error) {
-        console.log(error);
-        res.json({success:false,message:"Error"})
-    }
-}
+
+export const allBookings = async (req, res) => {
+  try {
+    const bookings = await bookingModel
+      .find({})
+      .sort({ createdAt: -1 })
+      .populate("userId", "name email")
+      .populate("packageId");
+    return res.status(200).json({success: true,data: bookings,});
+  } catch (error) {
+    console.error("All bookings error:", error.message);
+    console.error(error.stack);
+    console.error("ALL BOOKINGS ERROR:", error);
+    return res.status(500).json({
+      success: false,
+      message: error.message,
+    });
+  }
+};
+
 //my bookings
 
 export const mybookings=async (req,res) => {

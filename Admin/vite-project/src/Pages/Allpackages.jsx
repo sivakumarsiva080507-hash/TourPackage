@@ -20,6 +20,10 @@ const Allpackages = () => {
        if(response1.data.success){
         fetchAllPackages()
         alert("Packages removed successlully")
+       }
+       if(!response1.data.success){
+        console.log(console.error
+        )
        }       
     }
     useEffect(()=>{

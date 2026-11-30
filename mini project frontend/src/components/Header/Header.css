@@ -1,6 +1,11 @@
 .hero {
-    width: 100%;
-    position: relative;
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .hero img {
     width: 100%;

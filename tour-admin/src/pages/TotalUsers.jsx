@@ -83,7 +83,6 @@ const TotalUsers = () => {
                 <th className="px-5 py-4 font-semibold">Name</th>
                 <th className="px-5 py-4 font-semibold">Email</th>
                 <th className="px-5 py-4 font-semibold">Role</th>
-                <th className="px-5 py-4 font-semibold">Joined</th>
               </tr>
             </thead>
             <tbody>

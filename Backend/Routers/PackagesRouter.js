@@ -2,17 +2,35 @@ import { addPackages,removePackages,allPackagesData, selectedPackages, updatePac
 import express from "express";
 import multer from "multer"
 
-const PackagesRouter=express.Router()
+import path from "path";
+import fs from "fs";
+const PackagesRouter = express.Router();
+const uploadPath = path.join(process.cwd(), "uploads");
 
-const storage=multer.diskStorage({
-    destination:"uploads",
-    filename:(req,file,cb)=>{
-        return cb(null,`${Date.now()}${file.originalname}`)
+fs.mkdirSync(uploadPath, { recursive: true });
+
+const storage = multer.diskStorage({
+    destination: (req, file, cb) => {
+        cb(null, uploadPath);
+    },
+    filename: (req, file, cb) => {
+        cb(null, `${Date.now()}-${file.originalname}`);
     }
-})
-const upload=multer({storage:storage})
+});
 
-PackagesRouter.post("/add",upload.single("image"),addPackages)
+const upload = multer({ storage });
+
+PackagesRouter.post(
+    "/add",
+    upload.single("image"),
+    (req, res, next) => {
+        console.log("Add package route reached");
+        console.log("Upload directory:", uploadPath);
+        console.log("Uploaded file:", req.file);
+        next();
+    },
+    addPackages
+);
 PackagesRouter.post("/remove",removePackages)
 PackagesRouter.get("/all",allPackagesData)
 PackagesRouter.get("/:id",selectedPackages)

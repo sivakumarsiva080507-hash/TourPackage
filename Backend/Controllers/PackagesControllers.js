@@ -18,10 +18,10 @@ export const addPackages = async (req, res) => {
     try {
         const existingPackage = await packageModel.findOne({ name: req.body.name })
         if (existingPackage) {
-            res.json({ success: false, message: "Package already exists" })
+            return res.json({ success: false, message: "Package already exists" })
         }
         await packages.save()
-        res.json({ suucess: true, message: "Package added successfully" })
+        res.json({ success: true, message: "Package added successfully" })
     } catch (error) {
         console.log(error)
         res.json({ success: false, message: "Error" })

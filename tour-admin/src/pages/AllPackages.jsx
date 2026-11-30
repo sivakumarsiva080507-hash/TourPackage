@@ -54,9 +54,9 @@ const AllPackages = () => {
   const handleDelete = async (id) => {
     if (!window.confirm("Are you sure you want to delete this package?")) return;
     try {
-      await axios.delete(`${BACKEND_URL}/api/package/remove`, {
-        data: { id },
-      });
+      await axios.post(`${BACKEND_URL}/api/package/remove`, 
+         { id },
+      );
       toast.success("Package deleted!");
       setPackages((prev) => prev.filter((p) => p._id !== id));
     } catch {
@@ -255,7 +255,7 @@ const AllPackages = () => {
                         <div className="w-12 h-10 rounded-lg bg-indigo-100 flex items-center justify-center overflow-hidden">
                           {pkg.image ? (
                             <span className="text-xs text-indigo-400 font-medium text-center px-1 leading-tight">
-                              <img src={pkg.image} alt="" />
+                              <img src={`${BACKEND_URL}/images/${pkg.image}`} alt="" />
                             </span>
                           ) : (
                             <span className="text-xs text-gray-300">No img</span>
